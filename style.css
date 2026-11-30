@@ -1,0 +1,5 @@
+:root{--night:#070B1F;--glow:#FFB84A;--paper:#FFF6DF;--mist:#B4BDE6}
+body{margin:0;background:var(--night);color:var(--paper);font:16px/1.6 -apple-system,system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:40px 16px}
+h1{font-size:34px;margin:0 0 4px}h2{font-size:20px;margin-top:32px;color:var(--glow)}
+p,li{color:var(--mist)}a{color:var(--glow)}small{color:var(--mist)}
